@@ -1,5 +1,5 @@
 {
-  "versao": "1.7.2",
-  "notas": "Ajuste dos overlays (GC, reprise e intervalo) para a area segura do celular: logo e selos nao sao mais cortados nem ampliados na visualizacao mobile do Instagram.",
-  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.7.2/StudioCast-Setup-1.7.2.exe"
+  "versao": "1.7.3",
+  "notas": "Cupom pode ser so o codigo (desconto opcional) e com tamanho de fonte ajustavel; novo Cupom automatico que aparece sozinho de tempos em tempos (a cada X seg por Y seg), sem precisar de produtos; modo GC limpo para exibir cupom/produto na programacao gravada sem duplicar logo e AO VIVO.",
+  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.7.3/StudioCast-Setup-1.7.3.exe"
 }
