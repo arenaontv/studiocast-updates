@@ -1,5 +1,5 @@
 {
-  "versao": "1.7.3",
-  "notas": "Cupom pode ser so o codigo (desconto opcional) e com tamanho de fonte ajustavel; novo Cupom automatico que aparece sozinho de tempos em tempos (a cada X seg por Y seg), sem precisar de produtos; modo GC limpo para exibir cupom/produto na programacao gravada sem duplicar logo e AO VIVO.",
-  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.7.3/StudioCast-Setup-1.7.3.exe"
+  "versao": "1.7.4",
+  "notas": "Logo e AO VIVO reposicionados para nao cobrir o titulo da live no celular; selo REPRISE agora e opcional (liga/desliga na Programacao gravada); novo GC de Nome (nome em cima e funcao embaixo - apresentadora, modelo, etc.) com Exibir/Ocultar manual.",
+  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.7.4/StudioCast-Setup-1.7.4.exe"
 }
