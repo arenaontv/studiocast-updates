@@ -1,5 +1,5 @@
 {
-  "versao": "1.8.0",
-  "notas": "StudioCast 1.8.0:\n- Agendamento avancado da programacao gravada: datas especificas, todo dia e dias da semana.\n- Nova regua de playout no painel (o que esta no ar e a fila com horarios).\n- Opcao de iniciar a transmissao no OBS automaticamente no horario, com aviso para clicar AO VIVO.\n- Conexao do OBS verificada sozinha ao abrir o painel (senha ja salva).\n- Login master (equipe) x operador (cliente): o cliente so ve/mexe na parte dele.\n- Trava de acesso por licenca/pagamento, verificada ao vivo.",
-  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.8.0/StudioCast-Setup-1.8.0.exe"
+  "versao": "1.8.1",
+  "notas": "StudioCast 1.8.1:\n- Trava de licenca reforcada: com o acesso bloqueado ou vencido, os overlays do OBS (precos, cupons, reprise, intervalo, nome) ficam em branco automaticamente, nao so o painel.\n- O servidor revalida a licenca sozinho, inclusive apos reiniciar.\n- Inclui tudo da 1.8.0 (agendamento avancado, regua de playout, auto-transmitir, login master x operador e painel de clientes).",
+  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.8.1/StudioCast-Setup-1.8.1.exe"
 }
