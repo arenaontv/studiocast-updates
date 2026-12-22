@@ -1,5 +1,5 @@
 {
-  "versao": "1.9.1",
-  "notas": "StudioCast 1.9.1:\n- A conta master (equipe) acessa qualquer maquina, sem trava por maquina.\n- No BOX 05, o proprio cliente pode conectar a conta do YouTube (as credenciais seguem so master).\n- Status do YouTube (conectado / canal) visivel no painel de clientes.\n- Ajustes no status das lives e verificacao mais rapida.",
-  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.9.1/StudioCast-Setup-1.9.1.exe"
+  "versao": "1.9.2",
+  "notas": "StudioCast 1.9.2:\n- A conta master (equipe) acessa qualquer maquina, sem trava por maquina.\n- No BOX 05, o proprio cliente pode conectar a conta do YouTube (as credenciais seguem so master).\n- Status do YouTube (conectado / canal) visivel no painel de clientes.\n- O operador (cliente) agora tem o agendamento da Programacao Gravada, incluindo iniciar a transmissao no OBS no horario.\n- Upload de videos aceita tambem arquivos .MOV (iPhone).\n- Ajustes no status das lives e verificacao mais rapida.",
+  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.9.2/StudioCast-Setup-1.9.2.exe"
 }
