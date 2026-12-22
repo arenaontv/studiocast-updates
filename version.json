@@ -1,5 +1,5 @@
 {
-  "versao": "1.9.0",
-  "notas": "StudioCast 1.9.0:\n- Novo BOX 05 YouTube: criar lives com titulo e horario, iniciar e encerrar sozinho no horario (auto-start/stop), status ao vivo / transmitida, editar e excluir.\n- YouTube como box completo (produtos, cupons, GCs e OBS) igual aos outros.\n- Encerramento automatico da transmissao no fim do agendamento.\n- Correcoes de estabilidade no status do OBS.",
-  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.9.0/StudioCast-Setup-1.9.0.exe"
+  "versao": "1.9.1",
+  "notas": "StudioCast 1.9.1:\n- A conta master (equipe) acessa qualquer maquina, sem trava por maquina.\n- No BOX 05, o proprio cliente pode conectar a conta do YouTube (as credenciais seguem so master).\n- Status do YouTube (conectado / canal) visivel no painel de clientes.\n- Ajustes no status das lives e verificacao mais rapida.",
+  "instalador": "https://github.com/arenaontv/studiocast-updates/releases/download/v1.9.1/StudioCast-Setup-1.9.1.exe"
 }
